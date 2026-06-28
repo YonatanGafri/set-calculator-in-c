@@ -1,0 +1,116 @@
+Welcome! Here is your sets calculator
+You have 6 sets to work with:
+SETA, SETB, SETC, SETD, SETE, SETF
+Here are your functions: read_set, print_set, union_set, sub_set, symdiff_set, intersect_set, stop
+Pay attention to write it accurately.
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETB" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETD" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETE" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETF" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA, 45, 23, 6, 7, 4, 3, 75 ,45, 34, -1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+ 3  4  6  7  23  34  45  75 
+* * * This is your input as i got it * * * 
+	 "read_set SETB, 5, 4, 3, 2, 78, 45, 43, -1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETB" 
+ 2  3  4  5  43  45  78 
+* * * This is your input as i got it * * * 
+	 "read_set SETC,100,105,101,103,104,-1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+ 100  101  103  104  105 
+* * * This is your input as i got it * * * 
+	 "read_set SETC,127,0,3,126,127,0,-1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+ 0  3  126  127 
+* * * This is your input as i got it * * * 
+	 "read_set SETC,-1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETD, -1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETD" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETC , 110 , 111, 112 , -1" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+ 110  111  112 
+* * * This is your input as i got it * * * 
+	 "union_set SETA, SETB, SETD" 
+* * * This is your input as i got it * * * 
+	 "print_set SETD" 
+ 2  3  4  5  6  7  23  34  43  45  75  78 
+* * * This is your input as i got it * * * 
+	 "intersect_set SETA, SETB, SETE" 
+* * * This is your input as i got it * * * 
+	 "print_set SETE" 
+ 3  4  45 
+* * * This is your input as i got it * * * 
+	 "sub_set SETA, SETB, SETF" 
+* * * This is your input as i got it * * * 
+	 "print_set SETF" 
+ 6  7  23  34  75 
+* * * This is your input as i got it * * * 
+	 "symdiff_set SETA, SETB, SETF" 
+* * * This is your input as i got it * * * 
+	 "print_set SETF" 
+ 2  5  6  7  23  34  43  75  78 
+* * * This is your input as i got it * * * 
+	 "intersect_set SETA, SETC, SETD" 
+* * * This is your input as i got it * * * 
+	 "print_set SETD" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "union_set SETB, SETB, SETE" 
+* * * This is your input as i got it * * * 
+	 "print_set SETE" 
+ 2  3  4  5  43  45  78 
+* * * This is your input as i got it * * * 
+	 "intersect_set SETB, SETA, SETB" 
+* * * This is your input as i got it * * * 
+	 "print_set SETB" 
+ 3  4  45 
+* * * This is your input as i got it * * * 
+	 "union_set SETA, SETC, SETC" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+ 3  4  6  7  23  34  45  75  110  111  112 
+* * * This is your input as i got it * * * 
+	 "symdiff_set SETC, SETA, SETC" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+ 110  111  112 
+* * * This is your input as i got it * * * 
+	 "sub_set SETC,SETC,SETC" 
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "union_set SETF , SETC , SETF" 
+* * * This is your input as i got it * * * 
+	 "print_set SETF" 
+ 2  5  6  7  23  34  43  75  78 
+* * * This is your input as i got it * * * 
+	 "stop" 
+The program has stopped

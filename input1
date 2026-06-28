@@ -1,0 +1,10 @@
+print_set SETA
+print_set SETB
+print_set SETC
+print_set SETD
+print_set SETE
+print_set SETF
+
+print_set SETC, SETD
+print set SETD
+print_set SETH

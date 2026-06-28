@@ -1,0 +1,92 @@
+Welcome! Here is your sets calculator
+You have 6 sets to work with:
+SETA, SETB, SETC, SETD, SETE, SETF
+Here are your functions: read_set, print_set, union_set, sub_set, symdiff_set, intersect_set, stop
+Pay attention to write it accurately.
+* * * This is your input as i got it * * * 
+	 "read_set SETG,3,6,5,4,4,-1" 
+Undefined set name 
+* * * This is your input as i got it * * * 
+	 "print_set SETG" 
+Undefined set name 
+* * * This is your input as i got it * * * 
+	 "read_set setA,3,6,5,4,4,-1" 
+Undefined set name 
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "do_it SETA,SETB,SETC" 
+Undefined command name
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "UNION_set SETA,SETB,SETC" 
+Undefined command name
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA,45,567,34,-1" 
+Invalid set member – value out of range
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA,45,56,45,34" 
+List of set members is not terminated correctly
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA,45,-3,2,45,34,-1" 
+Invalid set member – value out of range
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA,45,2,xyz,34,-1" 
+Invalid set member – not an integer
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "read_set SETA,45,2,24.0,34,-1" 
+Invalid set member – not an integer
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "union_set SETC,SETA," 
+Missing parameter
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "union_set SETC,SETA,SETB," 
+Extraneous text after end of command
+* * * This is your input as i got it * * * 
+	 "print_set SETB" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "print_set SETC,SETD" 
+Extraneous text after end of command
+* * * This is your input as i got it * * * 
+	 "print_set SETC" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "sub_set SETF, ,SETD,SETA" 
+Multiple consecutive commas
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "intersect_set SETF SETD SETA" 
+Missing comma
+* * * This is your input as i got it * * * 
+	 "print_set SETA" 
+The set is empty
+* * * This is your input as i got it * * * 
+	 "symdiff,SETF,SETB,SETA" 
+Undefined command name

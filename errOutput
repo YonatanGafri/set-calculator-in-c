@@ -1,0 +1,9 @@
+Welcome! Here is your sets calculator
+You have 6 sets to work with:
+SETA, SETB, SETC, SETD, SETE, SETF
+Here are your functions: read_set, print_set, union_set, sub_set, symdiff_set, intersect_set, stop
+Pay attention to write it accurately.
+* * * This is your input as i got it * * * 
+	 "ÿ" 
+Undefined command name
+Error: Program has stopped due to absence of command
